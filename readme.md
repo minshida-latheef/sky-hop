@@ -17,6 +17,8 @@ A fast-paced, dark-mode Flappy Bird arcade game built with vanilla HTML5, CSS3, 
 \- \*\*Multi-Input Controls:\*\* Flap using mouse clicks, touchscreen taps, or the \*\*Spacebar / Up Arrow\*\* key with instant one-tap restarts.
 
 
+[click to view](https://minshida-latheef.github.io/sky-hop/)
+
 
 \## Project Structure
 
